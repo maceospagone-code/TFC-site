@@ -1,6 +1,4 @@
 
-@media(max-width:767px){a:is([href="#ueIYCM"],[href="/#ueIYCM"],[href="https://thefresh-corner.square.site/#ueIYCM"]){display:flex!important;align-items:center!important;justify-content:center!important;width:52%!important;max-width:260px!important;min-height:47px!important;margin-inline:auto!important;position:relative!important;top:-90px!important;background:#609f54!important;color:#fff!important;border-radius:14px!important;font-size:19px!important;text-decoration:none!important}}
-
 #fcDA{position:fixed;inset:0;margin:auto;width:calc(100% - 32px);max-width:460px;max-height:86vh;overflow:auto;box-sizing:border-box;background:#fff!important;color:#263722!important;border:0;border-radius:20px;padding:24px;font:15px/1.45 Arial!important;text-align:left;box-shadow:0 0 0 100vmax #0008}
 #fcDA::backdrop{background:none}
 #fcDA h2{text-align:center;font:700 25px Arial!important;color:#367523!important;margin:8px 0 20px}
@@ -14,35 +12,3 @@
 #fcDA [aria-checked=true] i:after{content:"✓"}
 #fcDA button:last-child{display:block;width:100%;margin-top:14px;padding:14px;border:0;border-radius:9px;background:#367523!important;color:#fff!important;font-weight:700!important}
 #fcDA button:disabled{opacity:.45;cursor:not-allowed}
-
-(()=>{
-  if(location.pathname!=="/")return;
-
-  function fix(){
-    if(innerWidth<768)return;
-    if(document.getElementById("fcDesktopBuy"))return;
-
-    const normalize=t=>(t||"").toLowerCase().replace(/[^a-z0-9]/g,"");
-    const headings=[...document.querySelectorAll("h1,h2,h3,h4,h5,h6")]
-      .filter(e=>normalize(e.textContent)==="100coldpressedjuice"&&e.getClientRects().length);
-
-    if(headings.length!==1)return;
-
-    const h=headings[0];
-    const b=document.createElement("a");
-    b.id="fcDesktopBuy";
-    b.href="https://thefresh-corner.square.site/s/shop";
-    b.textContent="Buy Now";
-
-    b.style.cssText="display:flex;align-items:center;justify-content:center;width:260px;max-width:90%;min-height:47px;margin:20px auto;background:#609f54;color:#fff;border-radius:14px;font-size:19px;text-decoration:none";
-
-    h.before(b);
-
-    const s=document.createElement("style");
-    s.textContent="@media(max-width:767px){#fcDesktopBuy{display:none!important}}";
-    document.head.append(s);
-  }
-
-  fix();
-  setInterval(fix,1000);
-})();
