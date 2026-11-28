@@ -1,2 +1,18 @@
 @media(max-width:767px){a:is([href="#ueIYCM"],[href="/#ueIYCM"],[href="https://thefresh-corner.square.site/#ueIYCM"]){display:flex!important;align-items:center!important;justify-content:center!important;width:52%!important;max-width:260px!important;min-height:47px!important;margin-inline:auto!important;position:relative!important;top:-90px!important;background:#609f54!important;color:#fff!important;border-radius:14px!important;font-size:19px!important;text-decoration:none!important}}
 
+@media(max-width:767px){a:is([href="#ueIYCM"],[href="/#ueIYCM"],[href="https://thefresh-corner.square.site/#ueIYCM"]){display:flex!important;align-items:center!important;justify-content:center!important;width:52%!important;max-width:260px!important;min-height:47px!important;margin-inline:auto!important;position:relative!important;top:-90px!important;background:#609f54!important;color:#fff!important;border-radius:14px!important;font-size:19px!important;text-decoration:none!important}}
+
+#fcDA{position:fixed;inset:0;margin:auto;width:calc(100% - 32px);max-width:460px;max-height:86vh;overflow:auto;box-sizing:border-box;background:#fff!important;color:#263722!important;border:0;border-radius:20px;padding:24px;font:15px/1.45 Arial!important;text-align:left;box-shadow:0 0 0 100vmax #0008}
+#fcDA::backdrop{background:none}
+#fcDA h2{text-align:center;font:700 25px Arial!important;color:#367523!important;margin:8px 0 20px}
+#fcDA p{display:flex;align-items:start;gap:12px;margin:0 0 16px;color:#263722!important;font:inherit}
+#fcDA svg{width:27px!important;height:27px!important;flex:none;fill:none;stroke:#367523;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+#fcDA>svg{display:block;width:46px!important;height:46px!important;margin:auto}
+#fcDA button{appearance:none!important;font:inherit!important}
+#fcDA [role=checkbox]{display:flex!important;align-items:center;gap:10px;width:100%;padding:12px;text-align:left;background:#f2f7ed!important;color:#263722!important;border:1px solid #d8e4d0;border-radius:10px}
+#fcDA [role=checkbox] i{display:grid!important;place-items:center;flex:0 0 22px;height:22px;border:2px solid #367523;border-radius:4px;background:#fff;color:#fff;font:700 17px Arial}
+#fcDA [aria-checked=true] i{background:#367523}
+#fcDA [aria-checked=true] i:after{content:"✓"}
+#fcDA button:last-child{display:block;width:100%;margin-top:14px;padding:14px;border:0;border-radius:9px;background:#367523!important;color:#fff!important;font-weight:700!important}
+#fcDA button:disabled{opacity:.45;cursor:not-allowed}
+
