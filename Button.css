@@ -12,3 +12,60 @@
 #fcDA [aria-checked=true] i:after{content:"✓"}
 #fcDA button:last-child{display:block;width:100%;margin-top:14px;padding:14px;border:0;border-radius:9px;background:#367523!important;color:#fff!important;font-weight:700!important}
 #fcDA button:disabled{opacity:.45;cursor:not-allowed}
+
+button.cart-add-more-items-button {
+  position: relative !important;
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: flex-start !important;
+  justify-content: center !important;
+  gap: 5px !important;
+  min-height: 86px !important;
+  padding: 16px 65px 16px 20px !important;
+  background: linear-gradient(110deg,#f3f8eb,#dfedce) !important;
+  border: 1.5px solid #76a45c !important;
+  border-radius: 12px !important;
+  color: #234b16 !important;
+  font-size: 19px !important;
+  font-weight: 700 !important;
+  transition: all .25s ease !important;
+}
+button.cart-add-more-items-button::before {
+  content: "MORE FRESHNESS";
+  font-size: 11px;
+  letter-spacing: 1.4px;
+}
+button.cart-add-more-items-button::after {
+  content: "→";
+  position: absolute;
+  right: 18px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 36px;
+  height: 36px;
+  display: grid;
+  place-items: center;
+  background: #367523;
+  color: white;
+  border-radius: 50%;
+  font-size: 23px;
+  transition: right .25s ease;
+}
+@media(hover:hover){
+  button.cart-add-more-items-button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 18px #36752329;
+  }
+  button.cart-add-more-items-button:hover::after {
+    right: 14px;
+  }
+}
+@media(prefers-reduced-motion:reduce){
+  button.cart-add-more-items-button {
+    transition: none !important;
+    transform: none !important;
+  }
+  button.cart-add-more-items-button::after {
+    transition: none;
+  }
+}
