@@ -14,14 +14,3 @@
 #fcDA [aria-checked=true] i:after{content:"✓"}
 #fcDA button:last-child{display:block;width:100%;margin-top:14px;padding:14px;border:0;border-radius:9px;background:#367523!important;color:#fff!important;font-weight:700!important}
 #fcDA button:disabled{opacity:.45;cursor:not-allowed}
-
-@media (min-width:768px) {
-  a:is([href="#ueIYCM"],[href="/#ueIYCM"],[href="https://thefresh-corner.square.site/#ueIYCM"]) {
-    position: relative !important;
-    left: -1px !important;
-    top: 161px !important;
-    width: 260px !important;
-    max-width: 100% !important;
-    min-height: 47px !important;
-  }
-}
